@@ -21,7 +21,7 @@ log = "0.4"
 rand = "0.10.1"
 socket2 = "0.6.3"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "sync"] }
-tokio-tungstenite = { version = "0.23", default-features = false, features = ["connect", "handshake"] }
+tokio-tungstenite = { version = "0.29", default-features = false, features = ["connect", "handshake"] }
 tokio-nethernet = { git = "https://github.com/LogicCuteGuy/axolotl-stack.git", package = "tokio-nethernet", features = ["discovery"] }
 tokio-raknet = { git = "https://github.com/LogicCuteGuy/axolotl-stack.git", package = "tokio-raknet" }
 hex = "0.4"
