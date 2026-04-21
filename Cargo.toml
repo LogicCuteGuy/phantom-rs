@@ -13,7 +13,7 @@ path = "src/main.rs"
 
 [dependencies]
 bytes = "1"
-clap = { version = "4.5", features = ["derive"] }
+clap = { version = "4.6", features = ["derive"] }
 ctrlc = "3.4"
 env_logger = "0.11"
 futures-util = "0.3"
